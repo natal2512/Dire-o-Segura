@@ -1,0 +1,10 @@
+PAINEL WEB E PÁGINAS LEGAIS - DIREÇÃO SEGURA
+
+1. Crie um repositório PÚBLICO no GitHub (ex.: direcaosegura-painel) e envie os arquivos desta pasta:
+   index.html, politica-de-privacidade.html, termos-de-uso.html.
+   (Nenhum tem senha. O repositório do app continua PRIVADO.)
+2. Settings > Pages > Deploy from a branch > main / (root) > Save.
+   Endereços: https://SEU-USUARIO.github.io/direcaosegura-painel/politica-de-privacidade.html (e termos-de-uso.html)
+3. Painel: no Google Cloud crie um ID de cliente OAuth "Aplicativo da Web" com a origem https://SEU-USUARIO.github.io
+   Para clientes, coloque esse ID em DEFAULT_CID no index.html.
+4. Preencha os campos [entre colchetes] das páginas legais e peça revisão de um advogado.
